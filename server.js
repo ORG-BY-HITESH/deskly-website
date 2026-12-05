@@ -393,6 +393,10 @@ app.get('/', (req, res) => {
     res.sendFile(path.join(__dirname, 'views', 'landing.html'));
 });
 
+app.get('/internships', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'internships.html'));
+});
+
 app.get('/windows-screen-time-tracker', (req, res) => {
     res.sendFile(path.join(__dirname, 'views', 'windows-screen-time-tracker.html'));
 });
