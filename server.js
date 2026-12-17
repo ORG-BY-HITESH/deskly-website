@@ -170,6 +170,8 @@ app.use(helmet({
     frameguard: { action: 'deny' },
     noSniff: true,
     referrerPolicy: { policy: 'strict-origin-when-cross-origin' },
+    // Social sites (X, LinkedIn, WhatsApp...) load the preview image and icons from their own pages.
+    crossOriginResourcePolicy: { policy: 'cross-origin' },
 }));
 
 // ─── SEO: force a single canonical host + protocol ─────────────────────────────
