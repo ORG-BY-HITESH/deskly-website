@@ -123,13 +123,12 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdn.simpleicons.org" crossorigin />
     <link rel="dns-prefetch" href="//cdn.simpleicons.org" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Instrument+Serif:ital@0;1&display=block"
-        rel="stylesheet" />
+    <link rel="stylesheet" href="/styles/fonts.css?v=20261217" />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
     <link
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20,300,0,0&display=block"
         rel="stylesheet" />
-    <link rel="stylesheet" href="/styles/shared-ui.css" />
+    <link rel="stylesheet" href="/styles/shared-ui.css?v=20261217" />
 
     <style>
         /* ═══════════════════════════════════════════════════
@@ -171,13 +170,12 @@
         }
 
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+            font-family: 'Google Sans Flex', 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
             background: var(--bg);
             color: var(--text);
             line-height: 1.6;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
-            font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
             overflow-x: clip;
             width: 100%;
             text-rendering: optimizeLegibility;
@@ -3012,6 +3010,33 @@
             width: 22px;
             height: 22px;
         }
+
+        /* Header (December 2026): the logo never shrinks or gets cut off, the
+           links sit closer together, and up to 1080px wide (tablets, small
+           laptops) the menu button takes over before the links run out of room. */
+        nav .logo {
+            flex-shrink: 0;
+            overflow: visible;
+        }
+
+        nav .nav-links {
+            gap: 2px;
+            margin-left: 16px;
+        }
+
+        nav .nav-links > a:not(.nav-cta) {
+            padding: 6px 10px;
+        }
+
+        @media (max-width: 1080px) {
+            nav .nav-links {
+                display: none;
+            }
+
+            .burger {
+                display: flex;
+            }
+        }
     </style>
     <script src="/js/analytics.js"></script>
     <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
@@ -3085,9 +3110,9 @@
 <section class="how" id="how">
         <div class="container">
             <div class="s-eyebrow reveal">How it works</div>
-            <h2 class="s-heading reveal" data-d="1">Install once.<br><em
+            <h1 class="s-heading reveal" data-d="1">Install once.<br><em
                     style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-0.02em">It
-                    handles the rest.</em></h2>
+                    handles the rest.</em></h1>
 
             <div class="steps">
                 <div class="step reveal" data-d="1">
@@ -3462,7 +3487,7 @@
             });
 
             window.addEventListener('resize', () => {
-                if (window.innerWidth > 640 && mobMenu?.classList.contains('open')) {
+                if (window.innerWidth > 1080 && mobMenu?.classList.contains('open')) {
                     closeMenu({ restoreFocus: false });
                 }
             }, { passive: true });

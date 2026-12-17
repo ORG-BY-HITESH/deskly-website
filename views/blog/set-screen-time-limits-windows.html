@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to Set Screen Time Limits on Windows 11 and 10</title>
+    <meta name="description" content="Three ways to limit screen time on Windows: Family Safety for a child, allowed sign-in hours with one command, and app and website limits for yourself." />
+    <meta name="keywords" content="set screen time limits windows, limit screen time on computer, windows 11 screen time limit, limit app usage windows, time limit pc" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://deskly.in/blog/set-screen-time-limits-windows" />
+    <meta name="theme-color" content="#0a0a0b" />
+
+    <meta property="og:title" content="How to Set Screen Time Limits on Windows 11 and 10" />
+    <meta property="og:description" content="Three ways to limit screen time on Windows: Family Safety for a child, allowed sign-in hours with one command, and app and website limits for yourself." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://deskly.in/blog/set-screen-time-limits-windows" />
+    <meta property="og:image" content="https://deskly.in/og-logo.png?v=3" />
+    <meta property="og:image:secure_url" content="https://deskly.in/og-logo.png?v=3" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Deskly logo" />
+    <meta property="og:site_name" content="Deskly" />
+    <meta property="article:published_time" content="2026-12-17" />
+    <meta property="article:modified_time" content="2026-12-17" />
+    <meta name="twitter:title" content="How to Set Screen Time Limits on Windows 11 and 10" />
+    <meta name="twitter:description" content="Three ways to limit screen time on Windows: Family Safety for a child, allowed sign-in hours with one command, and app and website limits for yourself." />
+    <meta name="twitter:image" content="https://deskly.in/og-logo.png?v=3" />
+    <meta name="twitter:image:alt" content="Deskly logo" />
+    <meta name="twitter:url" content="https://deskly.in/blog/set-screen-time-limits-windows" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="/styles/fonts.css?v=20261217" />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="/styles/seo-pages.css?v=20261217" />
+    <link rel="stylesheet" href="/styles/shared-ui.css?v=20261217" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "How to Set Screen Time Limits on Windows 11 and 10",
+      "description": "Three ways to limit screen time on Windows: Family Safety for a child, allowed sign-in hours with one command, and app and website limits for yourself.",
+      "image": "https://deskly.in/og-logo.png?v=3",
+      "url": "https://deskly.in/blog/set-screen-time-limits-windows",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "inLanguage": "en",
+      "wordCount": 856,
+      "author": {
+        "@type": "Organization",
+        "name": "Deskly",
+        "url": "https://deskly.in/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Deskly",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://deskly.in/og-logo.png?v=3"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://deskly.in/blog/set-screen-time-limits-windows"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I limit my own screen time on Windows without an app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not really. Windows' screen time limits are part of Microsoft Family Safety, which is designed for children's accounts, and net user only restricts sign-in hours. To limit specific apps or websites for yourself, use an app such as Deskly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I limit time on one app in Windows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a child, set an app limit in Microsoft Family Safety. For yourself, make a rule in Deskly for that app: for example, 1 hour a day, after which Deskly reminds you, closes the app, or locks it with your PIN."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I set different limits at weekends?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Family Safety lets you set a different schedule for each day, and a Deskly rule can have a different daily amount at weekends."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I remove a sign-in time limit set with net user?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open Terminal as administrator and run net user followed by the account name and /times:all, for example net user Alex /times:all."
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://deskly.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://deskly.in/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Set Screen Time Limits on Windows 11 and 10",
+          "item": "https://deskly.in/blog/set-screen-time-limits-windows"
+        }
+      ]
+    }
+    </script>
+    <script src="/js/analytics.js"></script>
+    <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+</head>
+
+<body>
+
+    <nav aria-label="Main">
+        <div class="inner">
+            <a href="/" class="logo" aria-label="Deskly home">
+                <div class="logo-icon">
+                    <img src="/assets/icon.svg" alt="Deskly" width="28" height="28" />
+                </div>
+                Deskly
+            </a>
+            <div class="nav-links">
+                <a href="/solutions">Solutions</a>
+                <a href="/features">Features</a>
+                <a href="/blog">Blog</a>
+                <a href="/account">Sign in</a>
+                <a href="/download/windows?source=nav_blog_post" class="nav-cta" data-analytics-event="web.cta.clicked" data-analytics-source="nav_blog_post">Get from Microsoft Store</a>
+            </div>
+            <details class="seo-mob-menu">
+                <summary class="seo-mob-toggle" aria-label="Open navigation menu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="4" y1="7" x2="20" y2="7" /><line x1="4" y1="12" x2="20" y2="12" /><line x1="4" y1="17" x2="20" y2="17" /></svg>
+                </summary>
+                <div class="seo-mob-panel">
+                    <a href="/solutions">Solutions</a>
+                    <a href="/features">Features</a>
+                    <a href="/blog">Blog</a>
+                    <a href="/account">Sign in</a>
+                    <a href="/download/windows?source=mobile_menu_blog_post" class="nav-cta" data-analytics-event="web.cta.clicked" data-analytics-source="mobile_menu_blog_post">Get from Microsoft Store</a>
+                </div>
+            </details>
+        </div>
+    </nav>
+
+    <main>
+        <section class="seo-header">
+            <div class="container">
+                <div class="seo-eyebrow">Blog · Guide</div>
+                <h1>How to set screen time <em>limits</em> on Windows</h1>
+                <p class="lead">Windows can limit screen time, but only in two situations: for a child in a Microsoft family group, or by restricting when an account may sign in. Limits for your own apps and websites need an app. Here's each method step by step, with what it can and can't do.</p>
+                <p class="seo-updated">Updated 17 December 2026 · 4 min read</p>
+                <div class="hero-actions">
+                    <ms-store-badge
+    productid="9N3XS93TJ82Q"
+    productname="Deskly - Screen Time, App Lock, Widgets & More"
+    window-mode="direct"
+    theme="auto"
+    size="large"
+    language="en-us"
+    animation="on">
+    <a href="/download/windows?source=web_badge" rel="nofollow" class="ms-store-badge-fallback" data-analytics-event="web.cta.clicked" data-analytics-source="web_badge">
+        <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft Store" width="161" height="44" />
+    </a>
+</ms-store-badge>
+                    <a class="btn btn-ghost" href="/blog">Back to Blog</a>
+                </div>
+            </div>
+        </section>
+
+        <section aria-label="Article body">
+            <div class="container">
+                <div class="seo-panel">
+                    <h2>The short answer</h2>
+                    <ul>
+                    <li><strong>For a child:</strong> Microsoft Family Safety sets daily screen time and app limits on their Windows account.</li>
+                    <li><strong>For a whole account, by the clock:</strong> <code>net user</code> sets the hours an account is allowed to sign in.</li>
+                    <li><strong>For yourself, per app or website:</strong> use an app such as <a href="/windows-app-and-website-limits">Deskly</a>, which limits apps, websites or whole categories after a daily amount or at set times.</li>
+                    </ul>
+                </div>
+
+                <div class="seo-panel">
+                    <h2>1. Family Safety: limits for a child's account</h2>
+                    <p>Microsoft Family Safety is free and works on Windows 10 and 11, Xbox and Android.</p>
+                    <ol>
+                    <li>Create a family group at <a href="https://account.microsoft.com/family">account.microsoft.com/family</a> and add your child with their own Microsoft account.</li>
+                    <li>Have your child sign in to the PC with that account.</li>
+                    <li>In the Family Safety app or website, choose your child, then <strong>Screen time</strong>.</li>
+                    <li>Set a schedule for the device: how much time is allowed each day, and between which hours. You can use one schedule for every day or a different one per day.</li>
+                    <li>To limit a single app or game rather than the whole PC, set an app limit for it.</li>
+                    </ol>
+                    <p>Your child can ask for more time, and you can approve it from your phone. Keep in mind that limits count the time a child is signed in, even if the PC is idle, so teach them to sign out when they're done. Reports need Windows' diagnostic data setting to stay on.</p>
+                </div>
+
+                <div class="seo-panel">
+                    <h2>2. Allowed sign-in hours with net user</h2>
+                    <p>For a local account on a shared PC, Windows can restrict the hours someone may sign in. Open <strong>Terminal (Admin)</strong> and run, for an account named Alex:</p>
+                    <p><code>net user Alex /times:M-F,07:00-21:00;Sa-Su,09:00-22:00</code></p>
+                    <p>That allows sign-in from 7 am to 9 pm on weekdays and 9 am to 10 pm at weekends. Times go in whole hours. Check the result with <code>net user Alex</code> (look for "Logon hours allowed"), and remove the restriction with <code>net user Alex /times:all</code>.</p>
+                    <p><strong>What it can't do.</strong> It controls when an account can sign in, not how long it stays signed in, and it doesn't limit individual apps. It's also meant for local accounts; for an account that signs in with a Microsoft account, Family Safety is the reliable option.</p>
+                </div>
+
+                <div class="seo-panel">
+                    <h2>3. Limits for yourself: apps, websites and categories</h2>
+                    <p>Windows has no screen time limits for your own account. To limit the apps and sites you use, you need an app. In <a href="/windows-app-and-website-limits">Deskly</a>, a limit is a rule:</p>
+                    <ol>
+                    <li>Install Deskly from the Microsoft Store and let it track a normal day or two, so you know which apps to limit.</li>
+                    <li>Open <strong>Rules</strong> and make a new rule.</li>
+                    <li>Choose what it covers: an app, a website (such as youtube.com), or a whole category, such as Entertainment.</li>
+                    <li>Choose when it applies: always, at set times (for example 9 am to 5 pm on weekdays), or after a daily amount (for example 1 hour a day, 2 at weekends).</li>
+                    <li>Choose what happens: a <strong>reminder</strong> (with up to three "5 more minutes" a day), a <strong>block</strong> (Deskly closes the app or the tab), or a <strong>lock</strong> that only your PIN opens.</li>
+                    </ol>
+                    <p>Deskly warns you 5 minutes before a daily amount runs out. If you protect a rule with your PIN, it can't be changed or turned off in a weak moment without the PIN. Websites are limited in every browser, without an extension.</p>
+                </div>
+
+                <div class="seo-panel">
+                    <h2>4. A timed session instead of a limit</h2>
+                    <p>Sometimes you don't need a daily limit, just an hour without distractions. Windows 11's <a href="/blog/windows-11-focus-sessions">Focus sessions</a> silence notifications for a set time, but don't block anything. <a href="/focus-app-for-windows">Deskly's Focus</a> blocks the apps and sites you choose for one block of time or in 25-minute cycles with breaks.</p>
+                </div>
+
+                <div class="seo-compare-wrap">
+                <table class="seo-compare">
+                <caption>Which method to use</caption>
+                <thead><tr><th scope="col">Method</th><th scope="col">Who it's for</th><th scope="col">Limits apps</th><th scope="col">Limits websites</th><th scope="col">Daily amount</th></tr></thead>
+                <tbody>
+                <tr><th scope="row">Family Safety</th><td>A child's account</td><td>Yes</td><td>Filters in Microsoft Edge</td><td>Yes</td></tr>
+                <tr><th scope="row">net user /times</th><td>Any local account</td><td>No</td><td>No</td><td>No, sign-in hours only</td></tr>
+                <tr><th scope="row">Deskly rules</th><td>You</td><td class="seo-compare-win">Yes</td><td class="seo-compare-win">Yes, every browser</td><td class="seo-compare-win">Yes, different at weekends</td></tr>
+                <tr><th scope="row">Windows 11 Focus</th><td>Anyone</td><td>No</td><td>No</td><td>No, one session at a time</td></tr>
+                </tbody>
+                </table>
+                </div>
+            </div>
+        </section>
+
+        <section aria-label="FAQ">
+            <div class="container">
+                <div class="seo-faq">
+                    <h2>Frequently asked questions</h2>
+                    <div class="faq-item">
+                        <strong>Can I limit my own screen time on Windows without an app?</strong>
+                        <p>Not really. Windows' screen time limits are part of Microsoft Family Safety, which is designed for children's accounts, and net user only restricts sign-in hours. To limit specific apps or websites for yourself, use an app such as Deskly.</p>
+                    </div>
+                    <div class="faq-item">
+                        <strong>How do I limit time on one app in Windows?</strong>
+                        <p>For a child, set an app limit in Microsoft Family Safety. For yourself, make a rule in Deskly for that app: for example, 1 hour a day, after which Deskly reminds you, closes the app, or locks it with your PIN.</p>
+                    </div>
+                    <div class="faq-item">
+                        <strong>Can I set different limits at weekends?</strong>
+                        <p>Yes. Family Safety lets you set a different schedule for each day, and a Deskly rule can have a different daily amount at weekends.</p>
+                    </div>
+                    <div class="faq-item">
+                        <strong>How do I remove a sign-in time limit set with net user?</strong>
+                        <p>Open Terminal as administrator and run net user followed by the account name and /times:all, for example net user Alex /times:all.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="seo-related" aria-label="Related pages">
+            <div class="container">
+                <div class="seo-related-label">Explore more</div>
+                <div class="seo-related-links">
+                    <a href="/windows-app-and-website-limits" class="seo-related-link">App &amp; website limits →</a>
+                    <a href="/app-blocker-for-windows" class="seo-related-link">App blocker →</a>
+                    <a href="/blog/reduce-screen-time-windows" class="seo-related-link">Reduce screen time →</a>
+                    <a href="/blog/block-distracting-apps-windows" class="seo-related-link">Block distracting apps →</a>
+                    <a href="/blog/check-digital-wellbeing-on-laptop" class="seo-related-link">Check screen time on a laptop →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="taped-card">
+                <div class="fc-brand">
+                    <a href="/" class="logo">
+                        <div class="logo-icon">
+                            <img src="/assets/icon.svg" alt="Deskly" width="24" height="24" />
+                        </div>
+                        Deskly
+                    </a>
+                    <p>A native Windows digital wellbeing companion for focus, awareness, and healthier habits.</p>
+                </div>
+
+                <div class="fc-links-wrap">
+                    <div class="fc-col">
+                        <h4>Solutions</h4>
+                        <a href="/windows-screen-time-tracker">Screen time tracker</a>
+                        <a href="/digital-wellbeing-windows">Digital wellbeing</a>
+                        <a href="/windows-app-and-website-limits">App &amp; website limits</a>
+                        <a href="/focus-app-for-windows">Focus app</a>
+                        <a href="/screen-time-timeline-windows">Screen time timeline</a>
+                        <a href="/desktop-widgets-for-windows">Desktop widgets</a>
+                        <a href="/solutions">All solutions →</a>
+                    </div>
+                    <div class="fc-col">
+                        <h4>Compare</h4>
+                        <a href="/deskly-vs-rescuetime">Deskly vs RescueTime</a>
+                        <a href="/deskly-vs-cold-turkey">Deskly vs Cold Turkey</a>
+                        <a href="/deskly-vs-freedom">Deskly vs Freedom</a>
+                        <a href="/blog">Blog</a>
+                        <a href="/download/windows?source=blog_post_footer" class="nav-cta" data-analytics-event="web.cta.clicked" data-analytics-source="blog_post_footer" style="width:fit-content; margin-top: 8px;">Get from Microsoft Store</a>
+                    </div>
+                    <div class="fc-col">
+                        <h4>Legal</h4>
+                        <a href="/privacy">Privacy Policy</a>
+                        <a href="/security">Security &amp; Data</a>
+                        <a href="/terms">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Deskly. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

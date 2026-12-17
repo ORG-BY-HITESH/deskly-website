@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How to Use Focus Sessions in Windows 11 (and What They Miss)</title>
+    <meta name="description" content="Windows 11's Focus mutes notifications and runs a timer. How to start a session, set up Do not disturb, link To Do and Spotify, and what Focus won't block." />
+    <meta name="keywords" content="windows 11 focus sessions, focus assist windows 11, windows focus mode, do not disturb windows 11, clock app focus" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://deskly.in/blog/windows-11-focus-sessions" />
+    <meta name="theme-color" content="#0a0a0b" />
+
+    <meta property="og:title" content="How to Use Focus Sessions in Windows 11 (and What They Miss)" />
+    <meta property="og:description" content="Windows 11's Focus mutes notifications and runs a timer. How to start a session, set up Do not disturb, link To Do and Spotify, and what Focus won't block." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://deskly.in/blog/windows-11-focus-sessions" />
+    <meta property="og:image" content="https://deskly.in/og-logo.png?v=3" />
+    <meta property="og:image:secure_url" content="https://deskly.in/og-logo.png?v=3" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Deskly logo" />
+    <meta property="og:site_name" content="Deskly" />
+    <meta property="article:published_time" content="2026-12-17" />
+    <meta property="article:modified_time" content="2026-12-17" />
+    <meta name="twitter:title" content="How to Use Focus Sessions in Windows 11 (and What They Miss)" />
+    <meta name="twitter:description" content="Windows 11's Focus mutes notifications and runs a timer. How to start a session, set up Do not disturb, link To Do and Spotify, and what Focus won't block." />
+    <meta name="twitter:image" content="https://deskly.in/og-logo.png?v=3" />
+    <meta name="twitter:image:alt" content="Deskly logo" />
+    <meta name="twitter:url" content="https://deskly.in/blog/windows-11-focus-sessions" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="/styles/fonts.css?v=20261217" />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="/styles/seo-pages.css?v=20261217" />
+    <link rel="stylesheet" href="/styles/shared-ui.css?v=20261217" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "How to Use Focus Sessions in Windows 11",
+      "description": "Windows 11's Focus mutes notifications and runs a timer. How to start a session, set up Do not disturb, link To Do and Spotify, and what Focus won't block.",
+      "image": "https://deskly.in/og-logo.png?v=3",
+      "url": "https://deskly.in/blog/windows-11-focus-sessions",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "inLanguage": "en",
+      "wordCount": 719,
+      "author": {
+        "@type": "Organization",
+        "name": "Deskly",
+        "url": "https://deskly.in/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Deskly",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://deskly.in/og-logo.png?v=3"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://deskly.in/blog/windows-11-focus-sessions"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where is Focus assist in Windows 11?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Windows 11 replaced Focus assist with two features: Do not disturb (Settings → System → Notifications) for silencing notifications, and Focus (Settings → System → Focus) for timed sessions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Windows 11 Focus block apps or websites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It turns on Do not disturb and hides taskbar badges and flashing, but you can still open any app or site. To block distractions during a session, use a focus app such as Deskly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I schedule focus sessions in Windows 11?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Focus sessions are started by hand, but Do not disturb can run on a schedule, for example every weekday morning, in Settings → System → Notifications → Do not disturb."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can't I find Focus in Windows 11?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You need Windows 11 version 22H2 or later and the Clock app. Update Windows, and reinstall Clock from the Microsoft Store if you removed it."
+          }
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://deskly.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://deskly.in/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Use Focus Sessions in Windows 11",
+          "item": "https://deskly.in/blog/windows-11-focus-sessions"
+        }
+      ]
+    }
+    </script>
+    <script src="/js/analytics.js"></script>
+    <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
+</head>
+
+<body>
+
+    <nav aria-label="Main">
+        <div class="inner">
+            <a href="/" class="logo" aria-label="Deskly home">
+                <div class="logo-icon">
+                    <img src="/assets/icon.svg" alt="Deskly" width="28" height="28" />
+                </div>
+                Deskly
+            </a>
+            <div class="nav-links">
+                <a href="/solutions">Solutions</a>
+                <a href="/features">Features</a>
+                <a href="/blog">Blog</a>
+                <a href="/account">Sign in</a>
+                <a href="/download/windows?source=nav_blog_post" class="nav-cta" data-analytics-event="web.cta.clicked" data-analytics-source="nav_blog_post">Get from Microsoft Store</a>
+            </div>
+            <details class="seo-mob-menu">
+                <summary class="seo-mob-toggle" aria-label="Open navigation menu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="4" y1="7" x2="20" y2="7" /><line x1="4" y1="12" x2="20" y2="12" /><line x1="4" y1="17" x2="20" y2="17" /></svg>
+                </summary>
+                <div class="seo-mob-panel">
+                    <a href="/solutions">Solutions</a>
+                    <a href="/features">Features</a>
+                    <a href="/blog">Blog</a>
+                    <a href="/account">Sign in</a>
+                    <a href="/download/windows?source=mobile_menu_blog_post" class="nav-cta" data-analytics-event="web.cta.clicked" data-analytics-source="mobile_menu_blog_post">Get from Microsoft Store</a>
+                </div>
+            </details>
+        </div>
+    </nav>
+
+    <main>
+        <section class="seo-header">
+            <div class="container">
+                <div class="seo-eyebrow">Blog · Guide</div>
+                <h1>How to use <em>Focus</em> in Windows 11</h1>
+                <p class="lead">Windows 11 has a focus timer that most people never find. It silences notifications, stops taskbar apps from flashing, and counts down your session. Here's how to use it well, and the one thing it doesn't do.</p>
+                <p class="seo-updated">Updated 17 December 2026 · 3 min read</p>
+                <div class="hero-actions">
+                    <ms-store-badge
+    productid="9N3XS93TJ82Q"
+    productname="Deskly - Screen Time, App Lock, Widgets & More"
+    window-mode="direct"
+    theme="auto"
+    size="large"
+    language="en-us"
+    animation="on">
+    <a href="/download/windows?source=web_badge" rel="nofollow" class="ms-store-badge-fallback" data-analytics-event="web.cta.clicked" data-analytics-source="web_badge">
+        <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft Store" width="161" height="44" />
+    </a>
+</ms-store-badge>
+                    <a class="btn btn-ghost" href="/blog">Back to Blog</a>
+                </div>
+            </div>
+        </section>
+
+        <section aria-label="Article body">
+            <div class="container">
+                <div class="seo-panel">
+                    <h2>The short answer</h2>
+                    <p>Press <kbd>Win</kbd> + <kbd>N</kbd>, choose a length under the calendar, and select <strong>Focus</strong>. Or go to <strong>Settings → System → Focus → Start focus session</strong>. Windows turns on Do not disturb, hides taskbar badges and flashing, and shows a timer. Focus doesn't block apps or websites; for that you need an app such as <a href="/focus-app-for-windows">Deskly</a>.</p>
+                </div>
+
+                <div class="seo-panel">
+                    <h2>Three ways to start a focus session</h2>
+                    <ol>
+                    <li><strong>From the taskbar.</strong> Select the date and time (or press <kbd>Win</kbd> + <kbd>N</kbd>). Below the calendar, set the length with + and −, then select <strong>Focus</strong>.</li>
+                    <li><strong>From Settings.</strong> Go to <strong>Settings → System → Focus</strong>, set the session length and select <strong>Start focus session</strong>.</li>
+                    <li><strong>From the Clock app.</strong> Open <strong>Clock → Focus sessions</strong> for the full version, with a daily goal, tasks and music.</li>
+                    </ol>
+                    <p>To end early, select <strong>Stop focus session</strong> in the same places. Focus needs Windows 11 version 22H2 or later and the Clock app; if you uninstalled Clock, reinstall it from the Microsoft Store.</p>
+                </div>
+
+                <div class="seo-panel">
+                    <h2>What happens during a session</h2>
+                    <ul>
+                    <li><strong>Do not disturb turns on.</strong> Notifications go quietly to the notification center instead of popping up.</li>
+                    <li><strong>Taskbar apps stop flashing</strong> and stop showing badges, such as unread counts on chat apps.</li>
+                    <li><strong>A timer appears</strong> in the Clock app so you can see how long is left.</li>
+                    </ul>
+                    <p>You choose which of these happen in <strong>Settings → System → Focus</strong>.</p>
+                </div>
+
+                <div class="seo-panel">
+                    <h2>Get more from the Clock app</h2>
+                    <ul>
+                    <li><strong>Daily goal:</strong> set how much focus time you want each day and watch your progress and streak.</li>
+                    <li><strong>Breaks:</strong> longer sessions can include short breaks, which you can skip.</li>
+                    <li><strong>Tasks:</strong> link Microsoft To Do and pick the task you're working on.</li>
+                    <li><strong>Music:</strong> link Spotify and start a focus playlist with the session.</li>
+                    </ul>
+                </div>
+
+                <div class="seo-panel">
+                    <h2>Set up Do not disturb for the rest of the day</h2>
+                    <p>Focus is for single sessions. For quiet that runs on its own, open <strong>Settings → System → Notifications → Do not disturb</strong>:</p>
+                    <ul>
+                    <li><strong>Schedule it,</strong> for example every evening or during your working hours.</li>
+                    <li><strong>Turn it on automatically</strong> when you play a game, use a full-screen app, duplicate your display to present, or for the first hour after a Windows feature update.</li>
+                    <li><strong>Set priority notifications</strong> so calls, reminders or the apps you choose still get through.</li>
+                    </ul>
+                    <p>If you're coming from Windows 10, this replaces Focus assist.</p>
+                </div>
+
+                <div class="seo-panel">
+                    <h2>What Focus doesn't do</h2>
+                    <p>Focus silences interruptions, but it doesn't stop you from opening distractions yourself. YouTube, Reddit or a game are still one click away, and for most people that's where focus breaks.</p>
+                    <p><a href="/focus-app-for-windows">Deskly's Focus</a> adds the missing part. Choose the apps, websites or whole categories that pull you away, then start one block or 25-minute cycles with breaks. In a gentle session Deskly nudges you when you drift; in a strict one it closes the app or tab, in every browser. Deskly also tracks your screen time, so you can see how your focused hours add up week by week.</p>
+                </div>
+
+                <div class="seo-panel">
+                    <h2>Tips for sessions that stick</h2>
+                    <ul>
+                    <li><strong>Decide the task before you start.</strong> A session without a task turns into tidying.</li>
+                    <li><strong>Start short.</strong> Two 25-minute sessions beat one abandoned two-hour session.</li>
+                    <li><strong>Close what you won't need.</strong> One browser window, one document.</li>
+                    <li><strong>Put the phone in another room.</strong> No PC setting can mute it from there.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section aria-label="FAQ">
+            <div class="container">
+                <div class="seo-faq">
+                    <h2>Frequently asked questions</h2>
+                    <div class="faq-item">
+                        <strong>Where is Focus assist in Windows 11?</strong>
+                        <p>Windows 11 replaced Focus assist with two features: Do not disturb (Settings → System → Notifications) for silencing notifications, and Focus (Settings → System → Focus) for timed sessions.</p>
+                    </div>
+                    <div class="faq-item">
+                        <strong>Does Windows 11 Focus block apps or websites?</strong>
+                        <p>No. It turns on Do not disturb and hides taskbar badges and flashing, but you can still open any app or site. To block distractions during a session, use a focus app such as Deskly.</p>
+                    </div>
+                    <div class="faq-item">
+                        <strong>Can I schedule focus sessions in Windows 11?</strong>
+                        <p>Focus sessions are started by hand, but Do not disturb can run on a schedule, for example every weekday morning, in Settings → System → Notifications → Do not disturb.</p>
+                    </div>
+                    <div class="faq-item">
+                        <strong>Why can't I find Focus in Windows 11?</strong>
+                        <p>You need Windows 11 version 22H2 or later and the Clock app. Update Windows, and reinstall Clock from the Microsoft Store if you removed it.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="seo-related" aria-label="Related pages">
+            <div class="container">
+                <div class="seo-related-label">Explore more</div>
+                <div class="seo-related-links">
+                    <a href="/focus-app-for-windows" class="seo-related-link">Focus app for Windows →</a>
+                    <a href="/blog/best-focus-apps-windows" class="seo-related-link">Best focus apps →</a>
+                    <a href="/blog/digital-wellbeing-tools-windows" class="seo-related-link">Digital wellbeing tools →</a>
+                    <a href="/blog/set-screen-time-limits-windows" class="seo-related-link">Set screen time limits →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="taped-card">
+                <div class="fc-brand">
+                    <a href="/" class="logo">
+                        <div class="logo-icon">
+                            <img src="/assets/icon.svg" alt="Deskly" width="24" height="24" />
+                        </div>
+                        Deskly
+                    </a>
+                    <p>A native Windows digital wellbeing companion for focus, awareness, and healthier habits.</p>
+                </div>
+
+                <div class="fc-links-wrap">
+                    <div class="fc-col">
+                        <h4>Solutions</h4>
+                        <a href="/windows-screen-time-tracker">Screen time tracker</a>
+                        <a href="/digital-wellbeing-windows">Digital wellbeing</a>
+                        <a href="/windows-app-and-website-limits">App &amp; website limits</a>
+                        <a href="/focus-app-for-windows">Focus app</a>
+                        <a href="/screen-time-timeline-windows">Screen time timeline</a>
+                        <a href="/desktop-widgets-for-windows">Desktop widgets</a>
+                        <a href="/solutions">All solutions →</a>
+                    </div>
+                    <div class="fc-col">
+                        <h4>Compare</h4>
+                        <a href="/deskly-vs-rescuetime">Deskly vs RescueTime</a>
+                        <a href="/deskly-vs-cold-turkey">Deskly vs Cold Turkey</a>
+                        <a href="/deskly-vs-freedom">Deskly vs Freedom</a>
+                        <a href="/blog">Blog</a>
+                        <a href="/download/windows?source=blog_post_footer" class="nav-cta" data-analytics-event="web.cta.clicked" data-analytics-source="blog_post_footer" style="width:fit-content; margin-top: 8px;">Get from Microsoft Store</a>
+                    </div>
+                    <div class="fc-col">
+                        <h4>Legal</h4>
+                        <a href="/privacy">Privacy Policy</a>
+                        <a href="/security">Security &amp; Data</a>
+                        <a href="/terms">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Deskly. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

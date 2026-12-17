@@ -34,13 +34,12 @@ html {
 }
 
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  font-family: 'Google Sans Flex', 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
   overflow-x: clip;
   text-rendering: optimizeLegibility;
 }
@@ -783,6 +782,99 @@ footer {
   }
 
   body::before { display: none; }
+}
+
+/* ── Links inside text ──
+   They had the text's colour and no underline (the reset at the top removes
+   both), so readers couldn't see them. */
+.seo-header .lead a,
+.seo-panel p a,
+.seo-panel li a,
+.seo-card p a,
+.faq-item p a,
+.seo-compare td a,
+.seo-compare-note a {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: rgba(122, 162, 255, 0.55);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.15s ease;
+}
+
+.seo-header .lead a:hover,
+.seo-panel p a:hover,
+.seo-panel li a:hover,
+.seo-card p a:hover,
+.faq-item p a:hover,
+.seo-compare td a:hover,
+.seo-compare-note a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* An odd card at the end of a two-column grid spans the row, instead of
+   leaving an empty cell in the border colour next to it. */
+@media (min-width: 769px) {
+  .seo-grid > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* ── Numbered steps and sub-headings in guides ── */
+.seo-panel ol {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.seo-panel ol li {
+  font-size: 0.88rem;
+  color: var(--text-2);
+  line-height: 1.6;
+  padding-left: 4px;
+}
+
+.seo-panel ol li::marker {
+  color: var(--text-3);
+  font-weight: 600;
+}
+
+.seo-panel ul:not(:last-child),
+.seo-panel ol:not(:last-child) {
+  margin-bottom: 14px;
+}
+
+.seo-panel h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 20px 0 8px;
+}
+
+.seo-panel strong,
+.seo-panel b {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.seo-panel kbd {
+  font-family: inherit;
+  font-size: 0.8em;
+  padding: 1px 6px;
+  border: 1px solid var(--border-2);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  color: var(--text);
+  background: var(--surface-2);
+  white-space: nowrap;
+}
+
+.seo-updated {
+  font-size: 0.78rem;
+  color: var(--text-3);
+  margin: -20px 0 28px;
 }
 
 .reveal {

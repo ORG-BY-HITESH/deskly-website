@@ -426,6 +426,32 @@ footer {
   color: #0a0a0b;
 }
 
+/* Footer links and the Store button stay on one line. On tablets the brand
+   goes above the links, so the three link columns get the card's full width. */
+.fc-col a {
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) and (max-width: 1080px) {
+  .taped-card {
+    flex-direction: column;
+  }
+
+  .fc-brand {
+    max-width: none;
+  }
+
+  .fc-links-wrap {
+    gap: 56px;
+  }
+}
+
+@media (min-width: 1081px) {
+  .fc-links-wrap {
+    gap: 56px;
+  }
+}
+
 .footer-bottom {
   display: flex;
   flex-direction: column;
@@ -541,38 +567,34 @@ footer {
   }
 }
 
-/* Microsoft Store Badge Premium Styles */
+/* Microsoft Store badge. The .ms-store-badge rule here was missing its closing
+   brace, so none of the rules after it ever applied; the badge has always
+   shown at the image's own size (161 × 44), and that's kept below. */
 .ms-store-badge {
     display: inline-block;
-    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.2s ease;
     border-radius: 4px;
     overflow: hidden;
+}
+
 ms-store-badge {
     display: inline-block;
-    min-height: 52px;
-    min-width: 160px;
     vertical-align: middle;
 }
 
 .ms-store-badge-fallback {
     display: inline-block;
     vertical-align: middle;
-    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.2s ease;
+    transition: filter 0.2s ease;
 }
 
 .ms-store-badge-fallback img {
-    height: 52px;
+    height: 44px;
     width: auto;
     display: block;
     border-radius: 4px;
 }
 
 .ms-store-badge-fallback:hover {
-    transform: translateY(-2px) scale(1.02);
-    filter: brightness(1.1);
-}
-
-.ms-store-badge-fallback:active {
-    transform: translateY(0) scale(0.98);
+    filter: brightness(1.12);
 }
 

@@ -38,6 +38,10 @@ const isProduction = process.env.NODE_ENV === 'production';
 const desktopScheme = process.env.DESKTOP_SCHEME || 'deskly';
 const enablePerfMetrics = process.env.ENABLE_PERF_METRICS === 'true';
 const desktopDownloadUrl = process.env.DESKTOP_DOWNLOAD_URL || 'ms-windows-store://pdp/?ProductId=9N3XS93TJ82Q';
+// The Store app link only works on Windows. Phones and Macs get Deskly's page on
+// the Microsoft Store website instead (most people searching "digital wellbeing
+// on laptop" read on their phone first).
+const storeWebUrl = 'https://apps.microsoft.com/detail/9N3XS93TJ82Q';
 const desktopUpdatesRepo = process.env.DESKTOP_UPDATES_REPO || 'ORG-BY-HITESH/deskly-updates';
 
 function resolveCookieDomain(urlString) {
@@ -140,6 +144,14 @@ try {
     const analyticsHost = new URL(WEBSITE_POSTHOG_HOST).origin;
     cspConnectSources.push(analyticsHost);
     cspScriptSources.push(analyticsHost);
+    // PostHog's browser library fetches its settings and add-ons from a
+    // separate assets host (us-assets.i.posthog.com for us.i.posthog.com).
+    // Without it the website's analytics ran without their settings.
+    const assetsHost = analyticsHost.replace(/^https:\/\/([a-z]+)\.i\.posthog\.com$/, 'https://$1-assets.i.posthog.com');
+    if (assetsHost !== analyticsHost) {
+        cspConnectSources.push(assetsHost);
+        cspScriptSources.push(assetsHost);
+    }
 } catch (_) {
     // Keep strict default when host is invalid.
 }
@@ -461,6 +473,38 @@ app.get('/blog/block-distracting-apps-windows', (req, res) => {
     res.sendFile(path.join(__dirname, 'views', 'blog', 'block-distracting-apps-windows.html'));
 });
 
+app.get('/blog/check-digital-wellbeing-on-laptop', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'blog', 'check-digital-wellbeing-on-laptop.html'));
+});
+
+app.get('/blog/digital-wellbeing-tools-windows', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'blog', 'digital-wellbeing-tools-windows.html'));
+});
+
+app.get('/blog/best-screen-time-trackers-windows', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'blog', 'best-screen-time-trackers-windows.html'));
+});
+
+app.get('/blog/best-focus-apps-windows', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'blog', 'best-focus-apps-windows.html'));
+});
+
+app.get('/blog/best-productivity-apps-windows', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'blog', 'best-productivity-apps-windows.html'));
+});
+
+app.get('/blog/essential-windows-apps', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'blog', 'essential-windows-apps.html'));
+});
+
+app.get('/blog/set-screen-time-limits-windows', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'blog', 'set-screen-time-limits-windows.html'));
+});
+
+app.get('/blog/windows-11-focus-sessions', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'blog', 'windows-11-focus-sessions.html'));
+});
+
 app.get('/deskly-vs-rescuetime', (req, res) => {
     res.sendFile(path.join(__dirname, 'views', 'deskly-vs-rescuetime.html'));
 });
@@ -534,6 +578,15 @@ app.get('/freedom-alternative-windows', (req, res) => {
     res.redirect(301, '/deskly-vs-freedom');
 });
 
+// Addresses Google has seen (Search Console, December 2026) that used to end in a 404.
+app.get('/deskly-vs-cold-turkey-blocker', (req, res) => {
+    res.redirect(301, '/deskly-vs-cold-turkey');
+});
+
+app.get('/deskly.in', (req, res) => {
+    res.redirect(301, '/');
+});
+
 // Privacy Policy Route
 app.get('/privacy', (req, res) => {
     res.sendFile(path.join(__dirname, 'views', 'privacy.html'));
@@ -550,12 +603,13 @@ app.get('/download/windows', apiLimiter, (req, res) => {
         ? req.query.aid.trim()
         : `web_${req.ip || 'unknown'}`;
 
+    const onWindows = /Windows NT/i.test(req.get('user-agent') || '');
     trackWebsiteEvent('web.download.requested', distinctId, {
         cta_source: ctaSource,
-        target: 'windows_installer',
+        target: onWindows ? 'windows_installer' : 'store_web_page',
     });
 
-    return res.redirect(302, desktopDownloadUrl);
+    return res.redirect(302, onWindows ? desktopDownloadUrl : storeWebUrl);
 });
 
 // App Dashboard Route (Requires auth)owser-based, for web visitors) ────────────────────────────
@@ -569,7 +623,7 @@ app.get('/account', accountLimiter, (req, res) => {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Deskly — Account</title>
-    <link rel="stylesheet" href="/styles/auth.css" />
+    <link rel="stylesheet" href="/styles/auth.css?v=20261217" />
 </head>
 <body class="auth-page">
     <div class="auth-card centered">
@@ -783,11 +837,11 @@ function desktopCallbackPage(user, deepLink) {
     <title>Signed In — Deskly</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles/fonts.css?v=20261217" />
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         body {
-            font-family: "Inter", system-ui, -apple-system, sans-serif;
+            font-family: 'Google Sans Flex', 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
             background: #09090b;
             color: #ededef;
             min-height: 100vh;
@@ -1136,11 +1190,11 @@ function accountPage(user) {
     <title>Account — Deskly</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles/fonts.css?v=20261217" />
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         body {
-            font-family: "Inter", system-ui, -apple-system, sans-serif;
+            font-family: 'Google Sans Flex', 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
             background: #09090b;
             color: #ededef;
             min-height: 100vh;
@@ -1510,7 +1564,7 @@ function statusPage({ title, message, code = null, danger = false }) {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>${esc(title)} — Deskly</title>
-    <link rel="stylesheet" href="/styles/auth.css" />
+    <link rel="stylesheet" href="/styles/auth.css?v=20261217" />
 </head>
 <body class="status-page">
     <div class="status-card">

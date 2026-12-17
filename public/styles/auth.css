@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('/styles/fonts.css');
 
 * {
   box-sizing: border-box;
@@ -10,7 +10,7 @@ html {
 
 body.auth-page {
   margin: 0;
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-family: 'Google Sans Flex', 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   background: #09090b;
   color: #ededef;
   min-height: 100vh;
@@ -395,7 +395,7 @@ body.auth-page.desktop-callback {
 
 body.status-page {
   margin: 0;
-  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-family: 'Google Sans Flex', 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   background: #09090b;
   color: #ededef;
   display: flex;

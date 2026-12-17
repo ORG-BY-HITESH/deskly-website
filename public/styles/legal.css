@@ -33,13 +33,12 @@ html {
 }
 
 body {
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  font-family: 'Google Sans Flex', 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   overflow-x: hidden;
   text-rendering: optimizeLegibility;
 }
@@ -263,6 +262,20 @@ footer {
 
   nav {
     padding: 10px 12px;
+  }
+}
+
+/* The rule above never hid the links (shared-ui.css, loaded later, shows them
+   again), and on phones they ran out of the bar. Keep them on one line, and
+   on phones show just the logo: these pages have no menu button, and every
+   link is in the footer. */
+nav .nav-links a {
+  white-space: nowrap;
+}
+
+@media (max-width: 560px) {
+  nav .nav-links {
+    display: none;
   }
 }
 
