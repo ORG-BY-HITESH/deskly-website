@@ -47,19 +47,17 @@
     <div class="page-header">
         <div class="container">
             <h1>Privacy Policy</h1>
-            <p>Effective Date: July 5, 2026</p>
+            <p>Effective Date: December 17, 2026</p>
         </div>
     </div>
 
     <div class="content container">
         <div class="highlight-box reveal">
             <h3>The "TL;DR" (Too Long; Didn't Read)</h3>
-            <p>Deskly is built on a simple philosophy: <strong>Your data is yours.</strong> The core tracking
-                functionality of Deskly operates entirely on your local machine. Your screen time data, including the
-                apps you use and websites you visit, lives in a folder you choose and is never uploaded anywhere unless
-                you explicitly turn on the optional cloud sync feature. Deskly does use anonymous, opt-out product
-                analytics (via PostHog) to understand feature usage — never your screen time content — and you can turn
-                that off too.</p>
+            <p>Deskly is built on a simple philosophy: <strong>Your data is yours.</strong> Your screen time data,
+                including the apps you use and websites you visit, is stored in a folder on your PC that you choose,
+                and is never uploaded anywhere. The Deskly app sends no analytics. You sign in with a Deskly account,
+                which holds only your email address, name and profile picture.</p>
         </div>
 
         <!-- Overview -->
@@ -76,31 +74,32 @@
         <p>All data collected by the Deskly desktop application regarding your computer usage, including but not limited
             to open applications, window titles, and website URLs, is <strong>stored locally on your device</strong> in
             your Vault. We do not transmit, upload, or sync this tracking data to our servers or any third-party servers
-            unless you explicitly enable the optional cloud sync feature described below.</p>
+            Deskly has no cloud sync: if you want a backup, you can put your Vault in a folder you sync yourself
+            (for example OneDrive), or export your data to JSON or CSV from Settings.</p>
         <h3>2.2. Location of Data</h3>
         <p>You choose the directory where your tracking data ("Vault") is stored. You have full access to view, modify,
             export, or delete this data at any time. It is stored in a readable JSON format.</p>
-        <h3>2.3. Optional Cloud Sync</h3>
-        <p>Deskly offers an <strong>opt-in</strong> cloud sync feature for backing up and syncing your Vault across
-            devices. This feature is disabled by default — your data stays local unless you turn it on. If you choose to
-            enable cloud sync, your Vault contents are encrypted in transit and stored on our servers for the sole
-            purpose of restoring and syncing your data; you can disable cloud sync and delete the synced copy at any
-            time from the app.</p>
-        <h3>2.4. Analytics and Diagnostics</h3>
-        <p>The Deskly desktop application uses <strong>PostHog</strong>, a product analytics provider, to collect
-            aggregate usage and diagnostic events (for example, which features are opened or whether the app
-            crashed) so we can understand what's working and fix bugs. This analytics collection is <strong>opt-out</strong>
-            and never includes your screen time data, window titles, website URLs, or any content from your Vault. If
-            you sign in to a Deskly account, your analytics activity is linked to an internal account identifier (plus
-            whether an email/name are on file — not their actual values) so we can understand usage across your
-            devices; this link is never used to inspect your Vault contents. You can disable analytics entirely from
-            Settings at any time, whether or not you're signed in.</p>
+        <h3>2.3. No Analytics in the App</h3>
+        <p>The Deskly desktop application (version 3.0 and later) does not collect analytics, usage statistics or
+            crash reports, and does not send your usage data anywhere.</p>
+        <h3>2.4. What the App Connects To</h3>
+        <p>The app connects to the internet only for these things:</p>
+        <ul>
+            <li><strong>Sign-in:</strong> it opens deskly.in in your browser to sign you in, and keeps the resulting
+                sign-in token on your PC, encrypted.</li>
+            <li><strong>Website icons:</strong> to show the icon of a website you used, the app asks Google's public
+                favicon service for that site's icon, which tells Google the site's domain name (for example
+                youtube.com). It never sends page addresses, titles or how long you spent there.</li>
+            <li><strong>Links you open:</strong> buttons such as "Manage account" open deskly.in or the Microsoft
+                Store in your browser.</li>
+        </ul>
+        <p>Updates are delivered by the Microsoft Store, under Microsoft's own privacy policy.</p>
         </div>
 
         <!-- Website & Accounts -->
         <h2 class="reveal">3. The Deskly Website and Accounts</h2>
         <div class="reveal">
-        <p>While the desktop app operates offline, we provide an optional account system via our website (deskly.in) for
+        <p>Deskly's tracking works offline. Accounts are provided through our website (deskly.in) for
             basic user management, authenticated via WorkOS (including Google OAuth).</p>
 
         <h3>3.1. Information We Collect Automatically</h3>
@@ -109,7 +108,7 @@
         </p>
 
         <h3>3.2. Information You Provide to Us</h3>
-        <p>If you choose to create an account or sign in to Deskly using a third-party provider like Google, we collect:
+        <p>When you create an account or sign in to Deskly, for example with Google, we collect:
         </p>
         <ul>
             <li>Your email address</li>
@@ -139,8 +138,7 @@
         <!-- Third Parties -->
         <h2 class="reveal">4. Third-Party Services</h2>
         <div class="reveal">
-        <p>We use the following trusted third-party services to operate the Deskly website, desktop app analytics, and
-            authentication system:
+        <p>We use the following trusted third-party services to operate the Deskly website and the sign-in system:
         </p>
         <ul>
             <li><strong>WorkOS</strong>: To handle user authentication securely. When you sign in with Google or another
@@ -148,8 +146,9 @@
                 section 3.2.</li>
             <li><strong>Vercel</strong>: To host our website and API endpoints. Vercel automatically collects standard
                 access logs for operational and security purposes.</li>
-            <li><strong>PostHog</strong>: To collect anonymous, opt-out product analytics from the desktop application
-                (section 2.4) and anonymous interaction analytics from the website (section 3.4).</li>
+            <li><strong>PostHog</strong>: To collect anonymous interaction analytics on the website (section 3.4).
+                The desktop app doesn't use it.</li>
+            <li><strong>Google</strong>: The public favicon service that supplies website icons in the app (section 2.4).</li>
         </ul>
         <p>We <strong>do not sell, rent, or trade</strong> your personal information or email address to any third
             parties.</p>
